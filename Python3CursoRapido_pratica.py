@@ -71,7 +71,7 @@ def excluir():
     
     for tarefa in tarefas:
         if tarefa['id'] == identif:
-            tarefa['feita'] = True
+            tarefa['ativo'] = False
             print('Tarefa excluída!')
             return
 
